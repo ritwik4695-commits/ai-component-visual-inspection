@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Private datasets
+dataset/
+datasets/
+
+# Model weights
+*.pt
+*.onnx
+*.pth
+
+# Generated outputs
+runs/
+results/
+*.cache
+
+# Private project documents
+*.xlsx
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
